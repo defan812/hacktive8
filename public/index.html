@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <header>
+            <div class="logo">
+                <span class="dot"></span>
+                <h1>Gemini AI</h1>
+            </div>
+            <div class="status">Online</div>
+        </header>
+
+        <div id="chat-box" class="chat-box">
+            <div class="message bot">
+                <div class="bubble">Halo! Saya asisten AI Gemini. Ada yang bisa saya bantu hari ini?</div>
+            </div>
+        </div>
+
+        <form id="chat-form" class="chat-input">
+            <input type="text" id="user-input" placeholder="Ketik pesan Anda di sini..." required autocomplete="off">
+            <button type="submit" id="send-btn">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                </svg>
+            </button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
